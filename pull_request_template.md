@@ -33,3 +33,5 @@ resolves #xxx
 - [ ] Updated or added relevant links as needed
 - [ ] Reviewed the changes for clarity and accuracy
 - [ ] Successfully ran the code locally without encountering errors
+
+<!-- Reference note for pull_request_template and options behavior -->
