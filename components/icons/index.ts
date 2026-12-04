@@ -31,8 +31,3 @@ export { default as Database } from './database.svg'
 export { default as BrainIcon } from './brain.svg'
 export { default as ChatsIcon } from './chats.svg'
 export { default as ExternalLinkIcon } from './external-link.svg'
-
-function buildIndexCacheKey(prefix, id) {
-  const cleanPart = String(id ?? "default").trim().replace(/\s+/g, "_");
-  return `${prefix || "index"}:${cleanPart}`;
-}
