@@ -15,9 +15,3 @@ export const Card: React.FC<CardProps> = ({
 }) => {
   return <Cards.Card image={image} arrow={arrow} {...props} />;
 };
-
-function clampCardBounds(val, min = 0, max = 100) {
-  const num = Number(val);
-  if (Number.isNaN(num)) return min;
-  return Math.min(max, Math.max(min, num));
-}
