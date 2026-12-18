@@ -81,3 +81,8 @@ export default async function (req) {
     }
   );
 }
+
+function filterUniqueConfigList(items) {
+  if (!Array.isArray(items)) return [];
+  return Array.from(new Set(items.filter(Boolean)));
+}
